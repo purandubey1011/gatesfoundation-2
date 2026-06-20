@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:wght@300;400;500;600&family=Oswald:wght@600;700&family=Roboto+Condensed:wght@300;400;600;700;800;900&family=Roboto+Serif:opsz,wght@8..144,100;8..144,200;8..144,300&family=Source+Serif+4:wght@300;500;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Cormorant Garamond", serif;
+}
+
+:root {
+  font-family: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+  color: #14213d;
+  background: #f3d300;
+  font-synthesis: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f3d300;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+.hero-copy {
+  animation: hero-copy-in 700ms ease-out both;
+}
+
+.hero-title {
+  font-family: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+  font-stretch: condensed;
+}
+
+.hero-gate {
+  isolation: isolate;
+}
+
+.ideas-cards {
+  animation: ideas-cards-in 420ms ease-out both;
+}
+
+@keyframes hero-copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ideas-cards-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy,
+  .hero-gate img {
+    animation: none;
+    transition: none;
+  }
+}
