@@ -1,6 +1,6 @@
 # Foundation Website Design
 
-A design practice project: a home page for a made-up foundation called Equity Works, inspired by the Gates Foundation website. It is not connected with the Gates Foundation.
+A design practice project: my own version of the Gates Foundation home page. It is not an official website and is not connected with the Gates Foundation.
 
 ## Features
 
